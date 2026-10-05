@@ -1,27 +1,34 @@
-# Public Health Data Lake — Architecture Wiki
+# Public Health Data Lake — Wiki
 
-All project diagrams live here on the **GitHub Wiki**, not in the main code repository.
+Documentation, diagrams, and planning for [aws-public-health-data-lake](https://github.com/nkanyisoCode/aws-public-health-data-lake).
 
-## UML diagrams
+> **Note:** Docs and diagrams live here on the Wiki — not in the main code repository.
 
-| Diagram | Description |
-|---------|-------------|
-| [Use Case Diagram](Use-Case-Diagram) | Actors and system capabilities |
-| [Sequence — Ingestion Pipeline](Sequence-Ingestion-Pipeline) | End-to-end ingest → clean → query flow |
-| [Class — Data Model](Class-Data-Model) | Star schema domain entities |
-| [Component — Terraform Modules](Component-Terraform-Modules) | Module dependencies |
-| [Deployment — AWS Infrastructure](Deployment-AWS-Infrastructure) | AWS services and nodes |
-| [Activity — Clean Lambda](Activity-Clean-Lambda) | Clean Lambda processing steps |
-| [State — S3 Object Lifecycle](State-S3-Object-Lifecycle) | Data movement through S3 zones |
-| [Gantt — 14-Day Plan](Gantt-14-Day-Plan) | Iteration 1 / 2 / 3 timeline |
-
-## Mermaid workflow diagrams
+## Documentation
 
 | Page | Description |
 |------|-------------|
-| [Architecture Overview](Architecture-Overview) | Runtime pipeline, 14-day plan, repo structure, IAM zones |
+| [Architecture](Architecture) | Data flow, S3 layout, networking, Terraform modules |
+| [Security Decisions](Security-Decisions) | Encryption, IAM, audit, CI/CD auth |
+| [Cost Estimate](Cost-Estimate) | Monthly spend and cost controls |
+| [Runbook](Runbook) | What to do when ingestion or cleaning fails |
+| [14-Day Plan](14-Day-Plan) | GitHub Issues index (iteration 1 / 2 / 3) |
 
-## Project links
+## Diagrams
+
+| Page | Type |
+|------|------|
+| [Architecture Overview](Architecture-Overview) | Mermaid workflow diagrams |
+| [Use Case Diagram](Use-Case-Diagram) | UML |
+| [Sequence — Ingestion Pipeline](Sequence-Ingestion-Pipeline) | UML |
+| [Class — Data Model](Class-Data-Model) | UML |
+| [Component — Terraform Modules](Component-Terraform-Modules) | UML |
+| [Deployment — AWS Infrastructure](Deployment-AWS-Infrastructure) | UML |
+| [Activity — Clean Lambda](Activity-Clean-Lambda) | UML |
+| [State — S3 Object Lifecycle](State-S3-Object-Lifecycle) | UML |
+| [Gantt — 14-Day Plan](Gantt-14-Day-Plan) | Gantt |
+
+## Links
 
 - [Code repository](https://github.com/nkanyisoCode/aws-public-health-data-lake)
-- [GitHub Issues (14-day plan)](https://github.com/nkanyisoCode/aws-public-health-data-lake/issues)
+- [GitHub Issues](https://github.com/nkanyisoCode/aws-public-health-data-lake/issues)
