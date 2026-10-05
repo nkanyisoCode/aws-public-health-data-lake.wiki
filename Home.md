@@ -1,6 +1,6 @@
 # Public Health Data Lake — Wiki
 
-Documentation, diagrams, and planning for [aws-public-health-data-lake](https://github.com/nkanyisoCode/aws-public-health-data-lake).
+Documentation and diagrams for [aws-public-health-data-lake](https://github.com/nkanyisoCode/aws-public-health-data-lake).
 
 > **Note:** Docs and diagrams live here on the Wiki — not in the main code repository.
 
@@ -12,7 +12,6 @@ Documentation, diagrams, and planning for [aws-public-health-data-lake](https://
 | [Security Decisions](Security-Decisions) | Encryption, IAM, audit, CI/CD auth |
 | [Cost Estimate](Cost-Estimate) | Monthly spend and cost controls |
 | [Runbook](Runbook) | What to do when ingestion or cleaning fails |
-| [14-Day Plan](14-Day-Plan) | GitHub Issues index (iteration 1 / 2 / 3) |
 
 ## Diagrams
 
@@ -26,7 +25,6 @@ Documentation, diagrams, and planning for [aws-public-health-data-lake](https://
 | [Deployment — AWS Infrastructure](Deployment-AWS-Infrastructure) | UML |
 | [Activity — Clean Lambda](Activity-Clean-Lambda) | UML |
 | [State — S3 Object Lifecycle](State-S3-Object-Lifecycle) | UML |
-| [Gantt — 14-Day Plan](Gantt-14-Day-Plan) | Gantt |
 
 ## Links
 

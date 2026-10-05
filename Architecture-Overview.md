@@ -60,41 +60,7 @@ flowchart TB
 
 ---
 
-## 2. Fourteen-day plan (three iterations)
-
-```mermaid
-flowchart LR
-    subgraph I1["Iteration 1 — Days 1-5"]
-        D1["Day 1 README"]
-        D2["Day 2 Docs"]
-        D3["Day 3 Runbook"]
-        D4["Day 4 Scripts"]
-        D5["Day 5 Ingest"]
-    end
-
-    subgraph I2["Iteration 2 — Days 6-10"]
-        D6["Day 6 Clean"]
-        D7["Day 7 Helpers"]
-        D8["Day 8 SQL"]
-        D9["Day 9 S3 TF"]
-        D10["Day 10 Ingest TF"]
-    end
-
-    subgraph I3["Iteration 3 — Days 11-14"]
-        D11["Day 11 Analytics"]
-        D12["Day 12 Security"]
-        D13["Day 13 Dev env"]
-        D14["Day 14 CI/CD"]
-    end
-
-    D1 --> D2 --> D3 --> D4 --> D5
-    D5 --> D6 --> D7 --> D8 --> D9 --> D10
-    D10 --> D11 --> D12 --> D13 --> D14
-```
-
----
-
-## 3. IAM roles and S3 zones
+## 2. IAM roles and S3 zones
 
 ```mermaid
 flowchart LR
